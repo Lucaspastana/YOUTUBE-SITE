@@ -1,0 +1,51 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* NAVBAR */
+nav {
+    position:fixed;      /* 🔥 fixa no topo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    border:10px;
+    padding: 0 20px;
+    background-color: #111;
+    z-index: 1000;        /* fica acima do resto */
+    
+}
+
+/* LOGO */
+.nav-main img {
+    height: 40px;
+    padding-left: 5rem;
+}
+.search {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+/* SEARCH */
+.search input {
+    padding:5px;
+    border-radius: 5px;
+    border: none;
+    width: 20rem;
+    height: 30px;
+    background-color: rgb(100, 102, 102);
+    
+}
+
+/* IMPORTANTE: empurra o conteúdo para baixo */
+body {
+    padding-top: 70px;   /* mesma altura da navbar */
+}
+
+/* grid-template-columns: repeat(5,200px) 5 colunas de 200px*/

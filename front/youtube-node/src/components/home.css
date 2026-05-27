@@ -1,0 +1,20 @@
+*{
+    padding: 0px;
+    
+   
+}
+
+#home-main{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap:8px;
+    
+}
+.item{
+    
+    color:aqua;
+    border: 1px solid #ffffff;
+    text-align: center;
+    padding: 4rem;
+    
+}
